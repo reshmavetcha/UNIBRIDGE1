@@ -1,21 +1,21 @@
 import React, { useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
-import { AuthProvider } from './context/AuthContext';
-import { Navbar } from './components/Navbar';
-import { Footer } from './components/Footer';
-import { AppShell } from './components/AppShell';
-import { LandingPage } from './pages/LandingPage';
-import { LoginPage, RegisterPage } from './pages/AuthPages';
-import { ExplorePage } from './pages/ExplorePage';
-import { DashboardPage } from './pages/DashboardPage';
-import { SkillSwapPage } from './pages/SkillSwapPage';
-import { TeammatesPage } from './pages/TeammatesPage';
-import { OpportunitiesPage } from './pages/OpportunitiesPage';
-import { MentorsPage } from './pages/MentorsPage';
-import { CampusHelpPage } from './pages/CampusHelpPage';
-import { ProfilePage } from './pages/ProfilePage';
-import { UniBuddyPage } from './pages/UniBuddyPage';
-import { AboutPage } from './pages/AboutPage';
+import { AuthProvider } from './AuthContext';
+import { Navbar } from './Navbar';
+import { Footer } from './Footer';
+import { AppShell } from './AppShell';
+import { LandingPage } from './LandingPage';
+import { LoginPage, RegisterPage } from './AuthPages';
+import { ExplorePage } from './ExplorePage';
+import { DashboardPage } from './DashboardPage';
+import { SkillSwapPage } from './SkillSwapPage';
+import { TeammatesPage } from './TeammatesPage';
+import { OpportunitiesPage } from './OpportunitiesPage';
+import { MentorsPage } from './MentorsPage';
+import { CampusHelpPage } from './CampusHelpPage';
+import { ProfilePage } from './ProfilePage';
+import { UniBuddyPage } from './UniBuddyPage';
+import { AboutPage } from './AboutPage';
 
 const ScrollToTop: React.FC = () => {
   const { pathname, hash } = useLocation();
