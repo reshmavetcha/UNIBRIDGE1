@@ -15,7 +15,7 @@ import {
 } from 'lucide-react';
 import { Logo } from './Logo';
 import { Avatar } from './Avatar';
-import { useAuth } from '../context/AuthContext';
+import { useAuth } from '../AuthContext';
 
 export const Navbar: React.FC = () => {
   const { user, logout } = useAuth();
