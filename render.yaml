@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: unibridge-api
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: UNIBRIDGE_SECRET
+        generateValue: true
+      - key: GEMINI_MODEL
+        value: gemini-2.0-flash
+      - key: GEMINI_API_KEY
+        sync: false

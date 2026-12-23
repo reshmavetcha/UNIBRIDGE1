@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables & secrets (keep .env.example)
+.env
+.env.*
+!.env.example
+
+# Logs & OS clutter
+*.log
+.DS_Store
+Thumbs.db
+
+# Local JSON database (auto-seeded from backend/src/seed.js if missing)
+backend/data/db.json
+backend/data/*.tmp
