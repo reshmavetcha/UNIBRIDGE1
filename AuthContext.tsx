@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect, useCallback } from 'react';
-import { api, getToken, setToken } from '../lib/api';
-import type { User } from '../lib/types';
+import { api, getToken, setToken } from '../api';
+import type { User } from '../types';
 
 interface Toast {
   id: number;
